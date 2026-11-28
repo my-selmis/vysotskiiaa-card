@@ -16,6 +16,23 @@ document.addEventListener("keydown", function (e) {
   setInputModality("keyboard");
 }, true);
 
+document.addEventListener("auxclick", function (e) {
+  if (e.button !== 1) return;
+
+  const target = e.target;
+  const link = target && target.closest
+    ? target.closest('a[data-umami-event="social-link-click"]')
+    : null;
+  if (!link) return;
+
+  const tracker = window.umami;
+  if (!tracker || typeof tracker.track !== "function") return;
+
+  tracker.track("social-link-click", {
+    platform: link.getAttribute("data-umami-event-platform")
+  });
+});
+
 
 
 // sidebar variables
@@ -242,6 +259,7 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
     e.preventDefault();
     setRoute(this.getAttribute("href"), null, false);
+    trackCurrentAnalyticsPage();
   });
 }
 
@@ -335,6 +353,26 @@ const parseRoute = function (hash) {
 
   const projectKey = parts.length === 1 && findProjectModalContent(parts[0]) ? parts[0] : null;
   return { page: DEFAULT_PAGE, modal: projectKey, pageSpecified: false };
+};
+
+let lastTrackedAnalyticsUrl = null;
+const trackCurrentAnalyticsPage = function () {
+  const route = parseRoute();
+  const url = route.modal
+    ? "/projects/" + route.modal
+    : route.page === "portfolio" ? "/portfolio" : "/resume";
+  const content = route.modal ? findProjectModalContent(route.modal) : null;
+  const title = content
+    ? content.getAttribute("data-modal-title") || route.modal
+    : route.page === "portfolio" ? "Portfolio" : "Resume";
+  const tracker = window.umami;
+
+  if (!tracker || typeof tracker.track !== "function" || url === lastTrackedAnalyticsUrl) return;
+
+  tracker.track(function (properties) {
+    return Object.assign({}, properties, { url: url, title: title });
+  });
+  lastTrackedAnalyticsUrl = url;
 };
 
 // Открывает модалку (только интерфейс, адрес не трогает). Возвращает false, если проекта нет.
@@ -438,6 +476,7 @@ const requestCloseProjectModal = function () {
     if (origin) showPage(origin.page, false);
     setRoute(baseHash, null, false);
     closeProjectModal(Boolean(origin));
+    trackCurrentAnalyticsPage();
     if (!origin) {
       const navigationLink = findPageNavigationLink(returnPage);
       if (navigationLink) navigationLink.focus({ preventScroll: true });
@@ -475,6 +514,7 @@ document.addEventListener("click", function (e) {
 
   if (openProjectModal(key, trigger)) {
     setRoute(href, { projectModal: true, projectModalId: historyId }, true);
+    trackCurrentAnalyticsPage();
   } else {
     projectModalOrigins.delete(historyId);
     currentProjectModalOrigin = null;
@@ -522,6 +562,7 @@ const applyRoute = function (opts) {
   } else if (projectModalContainer.classList.contains("active")) {
     closeProjectModal(Boolean(opts.restoreOrigin));
   }
+  trackCurrentAnalyticsPage();
 };
 
 // кнопки "Назад"/"Вперёд" и ручное изменение адреса
