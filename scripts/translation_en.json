@@ -14,11 +14,11 @@
   "resume_category": "CV",
   "portfolio_category": "Portfolio",
 
+
   "about_category": "About me",
   "about_text_1": "I have been learning game design and analysing games since 2021. I apply a systematic approach in game development and focus on systemic design. I favour creating simple mechanics from which emerge engaging dynamics similar to monsters in \"Lethal Company\" or abilities in the latest \"Zelda\" titles.",
   "about_text_2": "I'm into psychology as I love exploring player behaviour or effective learning techniques. To add to that, I follow industry research, such as Quantic Foundry's \"Player Motivations\".",
   "about_text_3": "Also, I have worked on games in unconventional genres, namely \"puzzle-runner\" and \"action-typer\".",
-
   "about_text2_1o": "I just love games! I have extensive gaming experience across all major platforms and in most genres, from casual to hardcore. I highly value player feedback, but also understand the games' business goals. I care about healthy team relationships, know how to resolve conflicts and find common ground. I base my reasoning on constructive arguments and can communicate my ideas clearly. I respect and practice a systematic approach to design and development (and life as well). My credo is: \"lead with wonder, shape with reason.\" Skill-wise, I'm a generalist and can also take on the role of a Product Manager.",
 
   "about_text2_1": [
@@ -36,15 +36,14 @@
     "analyse metrics, player feedback, test fun and UX",
     "formulate data-informed improvement hypotheses",
     
+
+    "design UX and create UI wireframes",
+    "work in Unity: configure (almost) any part of a project",
     "analyse metrics and funnels; formulate data-informed improvement hypotheses",
     "analyse player and community feedback; formulate data-informed improvement hypotheses",
     "analyse games from a fun and UX perspective; formulate improvement hypotheses",
-
-    
-    "design UX and create UI wireframes",
-    "work in Unity: configure (almost) any part of a project"
+    ""
   ],
-
 
   "tools_category": "My tools",
   "aoe_category": "My areas of expertise",
@@ -56,6 +55,8 @@
   "aoe_documentation_text": "Writing and maintaining GDDs, compiling references",
   "aoe_management": "Management",
   "aoe_management_text": "Organising work processes, assigning and overseeing tasks",
+
+
 
   "work_exp": "Work experience <p id=\"fullWorkExperience\"></p>",
   
@@ -70,7 +71,8 @@
 
 
 
-"work_aegate": "Aetherium Gate, Game Designer",
+  "work_aegate": "Aetherium Gate, Game Designer",
+
   "work_aegate_date": "August 2025 — June 2026",
   "work_aegate_text": "A small private game studio and startup. I worked as head Game Designer on an unannounced Mobile Action RPG. I was responsible for the main design decisions and worked closely with the management team on the overall vision of the game.",
   "work_aegate_project_r": [
@@ -82,6 +84,7 @@
     "Developed the game’s market positioning: hook and retain factors, the TA’s motivations",
     "Compiled a feature-list and a roadmap covering the full development through to release and beyond",
     
+
     "Designed and configured the behaviour models for regular enemies, elites, and bosses",
     "analysed competitors and defined the project's market positioning",
     "developed the game vision, defined the project's scope and iteration plan",
@@ -100,7 +103,9 @@
   ],
 
 
+
   "work_vir": "VIR Group, Game Designer",
+
   "work_vir_date": "January 2024 — September 2025",
   "work_vir_text": "A small commercial web and mobile game development studio. At the studio, I led and successfully shipped three projects as head Game Designer, taking responsibility for the main design decisions: from market analysis and concept to testing and fine-tuning in Unity.",
   "work_vir_moonshards":[
@@ -144,13 +149,6 @@
 
 
 
-  "work_vir_responsibilities_1": "Presenting new projects and analysis results",
-  "work_vir_responsibilities_2": "Defining a common vision for the game with the studio owners",
-  "work_vir_achievements_1":"Organised the team's workflow from scratch using a kanban system",
-  "work_vir_achievements_2":"Compiled a large library of meta-systems in casual mobile and browser games",
-  "work_vir_achievements_3":"All games have passed moderation on the CrazyGames platform",
-
-
   "work_pp": "Personal project",
   "work_pp2_date": "December 2023",
   "work_pp2_text": "Development and refinement of a game prototype with a friend.",
@@ -167,6 +165,8 @@
   "work_gamebox_achievements_1": "The game ranked 17th out of 107",
   "work_pp1_date": "July 2022",
   "work_pp1_text": "Development of a game prototype in the puzzle-runner genre with a small team.",
+
+
 
   "courses": "Courses",
 
@@ -185,13 +185,17 @@
   "education_bauman_date": "2019 — 2021",
   "education_bauman_text": "Incomplete bachelor degree in \"Applied Computer Science\".",
 
-  "portfolio_link": "<a href=\"https://www.figma.com/board/XPaTVdLUe62mio4da3h8nV\" target=\"_blank\" rel=\"noreferrer\">Link to my portfolio in FigJam</a>",
+
+
+
 
   "projects_category": "My projects",
   "projects_all": "All",
   "projects_commercial": "Сommercial development",
   "projects_pp": "Personal projects",
   "category": "Category",
+
+  "portfolio_link": "<a href=\"https://www.figma.com/board/XPaTVdLUe62mio4da3h8nV\" target=\"_blank\" rel=\"noreferrer\">Link to my portfolio in FigJam</a>",
 
   "project_r_url": "https://www.figma.com/board/XPaTVdLUe62mio4da3h8nV?node-id=4106-255&t=DjcGdYiQd9eMymDE-4",
   "moonshards_url": "https://www.figma.com/board/XPaTVdLUe62mio4da3h8nV?node-id=4106-256&t=DjcGdYiQd9eMymDE-4",
@@ -215,6 +219,7 @@
   "pm_link_gameplay": "gameplay video",
   "pm_link_trailer": "trailer",
 
+  
   
   "project_r_work_time": "11 months (2025–2026)",
 
