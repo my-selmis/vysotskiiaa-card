@@ -16,22 +16,52 @@ document.addEventListener("keydown", function (e) {
   setInputModality("keyboard");
 }, true);
 
-document.addEventListener("auxclick", function (e) {
-  if (e.button !== 1) return;
+const normalizeHostname = function (hostname) {
+  return hostname.toLowerCase().replace(/\.$/, "").replace(/^www\./, "");
+};
+
+const trackLinkEvent = function (e) {
+  if (e.type === "click" && e.button !== 0) return;
+  if (e.type === "auxclick" && e.button !== 1) return;
 
   const target = e.target;
-  const link = target && target.closest
-    ? target.closest('a[data-umami-event="social-link-click"]')
-    : null;
+  const link = target && target.closest ? target.closest("a[data-analytics-event]") : null;
   if (!link) return;
+
+  const eventName = link.getAttribute("data-analytics-event");
+  if (!eventName) return;
+
+  const projectContent = link.closest("[data-modal-content]");
+  const properties = {};
+
+  if (eventName === "project-link-click") {
+    if (!projectContent || !link.getAttribute("href")) return;
+    if ((link.protocol !== "http:" && link.protocol !== "https:") ||
+        normalizeHostname(link.hostname) === normalizeHostname(location.hostname)) return;
+
+    properties.project = projectContent.getAttribute("data-modal-content");
+  }
+
+  const propertyPrefix = "data-analytics-property-";
+  for (let i = 0; i < link.attributes.length; i++) {
+    const attribute = link.attributes[i];
+    if (attribute.name.indexOf(propertyPrefix) === 0) {
+      properties[attribute.name.slice(propertyPrefix.length)] = attribute.value;
+    }
+  }
+
+  if (eventName === "project-link-click") {
+    properties.destination = normalizeHostname(link.hostname);
+  }
 
   const tracker = window.umami;
   if (!tracker || typeof tracker.track !== "function") return;
 
-  tracker.track("social-link-click", {
-    platform: link.getAttribute("data-umami-event-platform")
-  });
-});
+  tracker.track(eventName, properties);
+};
+
+document.addEventListener("click", trackLinkEvent);
+document.addEventListener("auxclick", trackLinkEvent);
 
 
 
