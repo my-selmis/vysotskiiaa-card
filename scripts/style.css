@@ -2530,7 +2530,7 @@ video.pm-shot {
 
   .sidebar {
     position: sticky;
-    top: 60px;
+    top: 64px;
     max-height: max-content;
     height: 100%;
     margin-bottom: 0;
