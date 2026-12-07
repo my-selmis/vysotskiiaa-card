@@ -950,16 +950,70 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
 .timeline-item:not(:last-child) { margin-bottom: 20px; }
 
 .timeline-item-title {
-  font-size: var(--fs-6);
-  line-height: 1.3;
-  margin-bottom: 7px;
+  font-size: var(--fs-4);
+  line-height: 1.4;
+  margin-bottom: 10px;
 }
 
 .timeline-list span {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--onyx);
+  font-size: var(--fs-7);
   color: var(--vegas-gold);
   font-weight: var(--fw-400);
+  font-style: normal;
+  line-height: 1.4;
+}
+
+.timeline-text,
+.timeline-ul-tasks,
+.timeline-ul-achievements,
+.timeline-ol {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
   line-height: 1.6;
-  font-style: italic;
+  max-width: 700px;
+}
+
+.timeline-text {
+  margin-bottom: 14px;
+}
+
+.timeline-item > h5 {
+  margin: 18px 0 10px;
+  color: var(--white-2);
+  font-size: var(--fs-5);
+  font-weight: var(--fw-600);
+  /* line-height: 1.4; */
+}
+
+.timeline-ul-tasks {
+  padding-left: 10px;
+}
+
+.timeline-ul-tasks li {
+  position: relative;
+  padding-left: 1.4em;
+  /* color: var(--light-gray); */
+  margin-bottom: 12px;
+}
+
+.timeline-ul-tasks li::before {
+  position: absolute;
+  left: 0;
+  color: var(--white-2);
+  transform: translateY(-0.3em);
+  content: "•";
+  font-size: 1.6em;
+  font-weight: var(--fw-600);
+}
+
+.timeline-ul-tasks li:last-child {
+  margin-bottom: 0px;
 }
 
 .timeline-item:not(:last-child)::before {
@@ -988,7 +1042,7 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
   content: "";
   position: absolute;
   transform: translate(-50%, -50%);
-  top: 10px;
+  top: 12px;
   left: -30px; /* переопределяется в @media (min-width: 580px) */
   height: 12px;
   width: 12px;
@@ -1008,12 +1062,6 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
   background-repeat: no-repeat;
 }
 
-.timeline-text, .timeline-ul-tasks, .timeline-ul-achievements, .timeline-ol {
-  color: var(--light-gray);
-  font-weight: var(--fw-300);
-  line-height: 1.6;
-}
-
 .timeline-text a{
   color: inherit;
   display: inline;
@@ -1023,7 +1071,7 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
 
 .timeline-text a:hover { color: var(--white-2); }
 
-.timeline-ul-tasks li, .timeline-ul-achievements li, .timeline-ol li{
+.timeline-ul-achievements li, .timeline-ol li{
   color: var(--light-gray-70);
 }
 
@@ -1042,13 +1090,9 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
   counter-set: list-item 0;
 }
 
-.timeline-ul-tasks li::before, .timeline-ol li::before {
+.timeline-ol li::before {
   margin-right: 0.4em; /* Отступ между точкой и текстом */
   color: var(--light-gray-70); /* Цвет точки */
-}
-
-.timeline-ul-tasks li::before {
-  content: "-"; /* Большая точка перед каждым элементом списка */
 }
 
 .timeline-ul-achievements li::before {
@@ -2581,8 +2625,6 @@ video.pm-shot {
   /**
 	 * RESUME
 	 */
-
-  .timeline-text { max-width: 700px; }
 
 }
 
