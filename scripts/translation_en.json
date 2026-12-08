@@ -230,13 +230,13 @@
   "project_r_key_contributions": [
     "",
     "Designed the game foundation: the core gameplay loop, combat, and a deep system of abilities and attributes",
-    "Filled the game with content in <b>Unity</b>: levels, abilities, enemies/bosses and their behaviour",
+    "Created over 40 abilities and configured their logic using an in-house tool without involving developers",
+    "Conducted more than 10 playtests, gathering feedback from each one and using it to improve the game design and balance",
     "Solved the problem of combining 2D and 3D graphics: I designed shader requirements tailored to the specifics of a 2.5D game",
-    "Improved genre controls: designed and validated a new, easy-to-use control scheme for a mobile action rpg",
-    "Developed the game’s market positioning: hook and retain factors, the TA’s motivations",
-
-
-
+    "Improved genre controls: I designed and validated a new, easy-to-use control scheme for a mobile action rpg",
+    
+    
+    
     "Analysed the competition and developed a <b>vision</b> for a market-viable game",
     "Designed scalable <b>game systems</b> and their mechanics",
     "Wrote all the project <b>documentation</b>: product, conceptual and technical",
@@ -245,18 +245,20 @@
   ],
   "project_r_other_tasks": [
     "",
+    "Developed the game’s market positioning: hook and retain factors, the TA’s motivations",
     "Deconstructed the mobile action RPG genre, analysed the competition, and proposed the project’s USP and SSP",
+    "Filled the game with content in <b>Unity</b>: levels, abilities, enemies/bosses and their behaviour",
     "Broke down the development into several iterations, starting with a prototype, to gradually test the design",
     "Compiled a feature-list and a roadmap covering the full development through release and beyond",
     "Wrote the conceptual and technical documentation for the project",
     "Designed all the UX-wireframes in <b>Figma</b>",
     "Configured VFX for all attacks and abilities",
+    "Identified and documented over 100 bugs",
+    
+    
+    
     "Conducted playtests to assess the fun factor and difficulty",
     "Set up the balance based on playtests",
-    "Identified and documented over 100 bugs",
-
-
-
     "Together with the management team, I formulated and developed a shared vision for the project",
     "Analysed the needs of fans of the genre and drew up a target audience profile",
     "Broke down the design testing into several iterations, starting with a prototype, and drew up a roadmap",
