@@ -639,10 +639,14 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
   line-height: 1.6;
 }
 
-.about-text-ATSskills {
+.about-text-ATS {
   color: var(--light-gray-70);
   font-size: var(--fs-7-1);
   font-style: italic;
+}
+
+.about-text-ATS span {
+  display: inline;
 }
 
 /* .about-text p { margin-bottom: 15px; } */
@@ -961,7 +965,7 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
   padding: 3px 8px;
   border-radius: 6px;
   background: var(--onyx);
-  font-size: var(--fs-7);
+  font-size: var(--fs-7-1);
   color: var(--vegas-gold);
   font-weight: var(--fw-400);
   font-style: normal;
@@ -979,13 +983,11 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
   max-width: 700px;
 }
 
-.timeline-text {
-  margin-bottom: 14px;
-}
+/* .timeline-text { margin-bottom: 14px; } */
 
 .timeline-item > h5 {
   margin: 18px 0 10px;
-  color: var(--white-2);
+  color: var(--light-gray);
   font-size: var(--fs-5);
   font-weight: var(--fw-600);
   /* line-height: 1.4; */
@@ -997,7 +999,7 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
 
 .timeline-ul-tasks li {
   position: relative;
-  padding-left: 1.4em;
+  padding-left: 1.3em;
   /* color: var(--light-gray); */
   margin-bottom: 12px;
 }
@@ -1005,7 +1007,7 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
 .timeline-ul-tasks li::before {
   position: absolute;
   left: 0;
-  color: var(--white-2);
+  color: var(--light-gray);
   transform: translateY(-0.3em);
   content: "•";
   font-size: 1.6em;
@@ -1062,14 +1064,14 @@ html[data-input-modality="keyboard"] .navbar-link:focus { color: var(--light-gra
   background-repeat: no-repeat;
 }
 
-.timeline-text a{
+.timeline-text a, .timeline-item > h5 a{
   color: inherit;
   display: inline;
   text-decoration: underline;
   transition: color var(--transition-1);
 }
 
-.timeline-text a:hover { color: var(--white-2); }
+.timeline-text a:hover, .timeline-item > h5 a:hover { color: var(--white-2); }
 
 .timeline-ul-achievements li, .timeline-ol li{
   color: var(--light-gray-70);
