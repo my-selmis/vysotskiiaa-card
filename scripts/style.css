@@ -15,6 +15,24 @@
   #CUSTOM PROPERTY
 \*-----------------------------------*/
 
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('./font_noto-sans/NotoSans-VariableFont_wdth,wght.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('./font_noto-sans/NotoSans-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: swap;
+}
+
 :root {
 
   /**
@@ -74,7 +92,7 @@
    */
 
   /* font-family */
-  --ff-poppins: 'Poppins', sans-serif;
+  --ff-main: 'Noto Sans', sans-serif;
 
   /* font-size */
   --fs-1: 24px;
@@ -164,7 +182,7 @@ html[data-input-modality="keyboard"] :focus {
 }
 
 html {
-  font-family: var(--ff-poppins);
+  font-family: var(--ff-main);
   /* резервируем место под скроллбар: контент не "прыгает" при его появлении и исчезновении
      (смена вкладок, открытие и закрытие модалки) */
   scrollbar-gutter: stable;
@@ -368,7 +386,7 @@ article.active {
   background: transparent;
   color: var(--light-gray-70);
   font-size: var(--fs-6);
-  font-family: var(--ff-poppins);
+  font-family: var(--ff-main);
   font-weight: var(--fw-400);
   line-height: 1;
   cursor: pointer;
