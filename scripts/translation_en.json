@@ -22,26 +22,25 @@
   "about_text2_1o": "I just love games! I have extensive gaming experience across all major platforms and in most genres, from casual to hardcore. I highly value player feedback, but also understand the games' business goals. I care about healthy team relationships, know how to resolve conflicts and find common ground. I base my reasoning on constructive arguments and can communicate my ideas clearly. I respect and practice a systematic approach to design and development (and life as well). My credo is: \"lead with wonder, shape with reason.\" Skill-wise, I'm a generalist and can also take on the role of a Product Manager.",
 
   "about_text2_1": [
-    "I just love games: playing, analysing, creating them! I have extensive gaming experience and don’t limit myself to any genre or platform. I adapt quickly to the specifics of a game and its genre, I know how to find the fun and build on it. Skill-wise, I'm a Generalist and a Feature/Product Owner, covering the full development cycle: concept, documentation, support, configuration, testing, iteration, and post-analysis.",
-    "My credo is: <i>Lead with wonder, Shape with reason!</i>"
+    "Game Designer with 2.5 years of commercial experience developing Action RPG, Idle RPG, Strategy, and Casual games. As Lead Game Designer, I took three projects from scratch to release, including Cool Kingdom, which earned a 9.3/10 player rating on CrazyGames.",
+    "I specialise in designing game mechanics, improving player experience, and finding solutions that increase engagement. I have broad gaming experience and adapt mechanics to the specifics of different genres and platforms.",
+    "I work as a Game Design Generalist and Feature Owner, covering the full development cycle for game mechanics: from concept, design, and documentation through implementation, balancing, testing, and further iterations based on feedback and data."
   ],
   "about_text2_2": [
     "My core competencies:",
-    "analyse the market: competitors, audience, trends",
-    "define the game's market strategy and positioning",
-    "define and evolve the vision for the game",
-    "design scalable game systems and engaging gameplay loops",
-    "configure game balance, progression, and economy (both mathematically and by feel)",
-    "write gd-documentation: from technical specifications to product documentation",
-    "analyse metrics, player feedback, test fun and UX",
-    "formulate data-informed improvement hypotheses",
-    
+    "analyse markets: competitors, audiences, and trends",
+    "develop game positioning",
+    "form and evolve the game vision",
+    "design game systems and loops (core and meta)",
+    "configure balance, progression, and economy (through both mathematics and playfeel)",
+    "maintain game design documentation, from specifications to product documentation",
+    "analyse metrics and player feedback, testing for fun and UX",
+    "formulate improvement hypotheses based on analysis",
 
+    "analyse games for fun and UX",
+    "own features end to end: concept, implementation support, testing, configuration, and post-analysis",
     "design UX and create UI wireframes",
-    "work in Unity: configure (almost) any part of a project",
-    "analyse metrics and funnels; formulate data-informed improvement hypotheses",
-    "analyse player and community feedback; formulate data-informed improvement hypotheses",
-    "analyse games from a fun and UX perspective; formulate improvement hypotheses",
+    "work in Unity and configure almost every part of a project",
     ""
   ],
 
@@ -68,8 +67,8 @@
   "month_one": "{{count}} month",
   "month_other": "{{count}} months",
 
-  "work_responsibilities": "Responsibilities:",
-  "work_achievements": "Achievements / highlights:",
+  "work_achievements": "Achievements",
+  "work_tasks": "Tasks",
   "work_projects": "Projects:",
 
 
@@ -77,32 +76,24 @@
   "work_aegate": "Aetherium Gate | Game Designer",
 
   "work_aegate_date": "August 2025 — June 2026",
-  "work_aegate_text": "A small private game studio and startup. I worked as head Game Designer on an unannounced Mobile Action RPG. I was responsible for the main design decisions and worked closely with the management team on the overall vision of the game.",
-  "work_aegate_project_r": [
-    "My key contributions to <a href=\"#project_r\" data-modal-target=\"project_r\">Project R</a> (midcore, action rpg):",
-    "Designed the core gameplay loop, combat, and a deep system of abilities and attributes",
-    "Created and configured content in Unity: levels, abilities, enemies/bosses and their behaviour",
-    "Designed shader requirements tailored to the specifics of a 2.5D game",
-    "Designed and validated a new, easy-to-use control scheme for a mobile action rpg",
-    "Developed the game’s market positioning: hook and retain factors, the TA’s motivations",
-    "Compiled a feature-list and a roadmap covering the full development through to release and beyond",
-    
-
-    "Designed and configured the behaviour models for regular enemies, elites, and bosses",
-    "analysed competitors and defined the project's market positioning",
-    "developed the game vision, defined the project's scope and iteration plan",
-    "wrote product gd-documentation: vision, feature list, and roadmap",
-    "wrote technical and conceptual gd-documentation",
-    "designed gameplay mechanics, tested and configured them in Unity",
-    "created and configured levels, abilities, enemies -- all in Unity",
-    "designed the UX and created UI wireframes",
-    "conducted playtests at every iteration to improve the game and its balance",
-    "defined the value proposition and target audience through player archetypes and their motivations",
-    "established a process for task planning and review within the team"
+  "work_aegate_text": "A small private game studio and startup. I served as Lead Game Designer on an unannounced <a href=\"#project_r\" data-modal-target=\"project_r\">Mobile Action RPG</a>. I was responsible for the main design decisions and worked closely with management to shape the overall vision.",
+  "work_aegate_achievements": [
+    "",
+    "Built and iteratively improved a Mobile Action RPG prototype within 1 month, validated the core gameplay loop and initial concept, and designed a scalable combat system with varied characters and builds.",
+    "Conducted 10+ playtests, identified engagement issues during level exploration, and expanded the core gameplay by introducing a key-item collection mechanic.",
+    "Created and configured 40+ abilities independently, fully covering the game's content setup without requiring developer resources.",
+    "Resolved 3 types of visual defects in a 2.5D game by defining shader requirements for correct 2D/3D interaction, transparency, and object intersections.",
+    "Reduced the control learning time from 4 minutes to 1 minute for players without mobile-gaming experience and improved dash accuracy by ~30% by designing and validating a new control scheme.",
+    "Established a Kanban-based development process from scratch for a 15-person team, introducing a unified backlog, prioritisation, and mechanic readiness tracking to improve roadmap transparency and timeline predictability by ~60%.",
+    ""
   ],
-  "work_aegate_other": [
-    "Internal initiatives:",
-    "Set up the process for setting and tracking tasks within the team, based on Kanban"
+  "work_aegate_tasks": [
+    "",
+    "Analysed competitors and audiences, identified trends, and developed the game's market positioning.",
+    "Shaped and evolved the game vision and designed game systems and loops.",
+    "Configured difficulty, balance, and mechanic parameters.",
+    "Maintained documentation: technical specifications, briefs, vision, feature lists, and roadmaps.",
+    "Populated the game with content in Unity: created levels and abilities and designed enemies, bosses, and their behaviours."
   ],
 
 
@@ -110,7 +101,22 @@
   "work_vir": "VIR Group | Game Designer",
 
   "work_vir_date": "January 2024 — September 2025",
-  "work_vir_text": "A small commercial web and mobile game development studio. At the studio, I led and successfully shipped three projects as head Game Designer, taking responsibility for the main design decisions: from market analysis and concept to testing and fine-tuning in Unity.",
+  "work_vir_text": "A small commercial web and mobile game development studio. At the studio, I led and successfully shipped three projects as Lead Game Designer, taking responsibility for the main design decisions: from market analysis and concept to testing and fine-tuning in Unity.",
+  "work_vir_achievements":[
+    "",
+    "For <a href=\"#moonshards\" data-modal-target=\"moonshards\">Moonshards -- IDLE RPG</a> (midcore, idle RPG), built a parametric model for difficulty, economy, and progression balance. Changes to the base parameters automatically recalculate enemy and item stats while preserving individual configurations.",
+    "For <a href=\"#cool_kingdom\" data-modal-target=\"cool_kingdom\">Cool Kingdom</a> (casual, strategy), designed native rewarded ads that reached a 47.65% conversion rate and averaged 9.89 rewarded ads per active player after conversion.",
+    "For <a href=\"#cool_kingdom\" data-modal-target=\"cool_kingdom\">Cool Kingdom</a> (casual, strategy), designed the gameplay and character dialogue and personalities, helping the game earn a 9.3/10 player rating on CrazyGames.",
+    "Established a Kanban-based development process from scratch for an 8-person team, introducing a unified backlog, prioritisation, and mechanic readiness tracking to improve roadmap transparency and timeline predictability by ~60%."
+  ],
+  "work_vir_tasks":[
+    "",
+    "Analysed competitors and audiences, identified trends, and developed game positioning.",
+    "Shaped and evolved the game vision and designed game systems and loops.",
+    "Configured balance, difficulty, and mechanic parameters.",
+    "Maintained documentation: technical specifications, briefs, vision, feature lists, and roadmaps."
+  ],
+
   "work_vir_moonshards":[
     "My key contributions to <a href=\"#moonshards\" data-modal-target=\"moonshards\">Moonshards -- IDLE RPG</a> (midcore, idle rpg):",
     "Designed the combat system, ability and item systems, the gacha-system",
@@ -179,7 +185,7 @@
   "courses_sb_documentation_date": "2023",
   "courses_sb_techgamedev": "Technical foundations of game development - Skillbox",
   "courses_sb_techgamedev_date": "2023",
-  "courses_coursera_googlesheets": "Doing more with Google Sheets - Coursera",
+  "courses_coursera_googlesheets": "Doing more with Google Sheets – Coursera",
   "courses_coursera_googlesheets_date": "2021",
 
   "education": "Education",
@@ -229,31 +235,30 @@
   "project_r_description": "An unannounced gacha-game with pixel art. The aim of the project was to create a mobile Action RPG with deep gameplay for a more engaged audience.",
   "project_r_key_contributions": [
     "",
-    "Designed the game foundation: the core gameplay loop, combat, and a deep system of abilities and attributes",
-    "Created over 40 abilities and configured their logic using an in-house tool without involving developers",
-    "Conducted more than 10 playtests, gathering feedback from each one and using it to improve the game design and balance",
-    "Solved the problem of combining 2D and 3D graphics: I designed shader requirements tailored to the specifics of a 2.5D game",
-    "Improved genre controls: I designed and validated a new, easy-to-use control scheme for a mobile action rpg",
-    
-    
-    
-    "Analysed the competition and developed a <b>vision</b> for a market-viable game",
-    "Designed scalable <b>game systems</b> and their mechanics",
-    "Wrote all the project <b>documentation</b>: product, conceptual and technical",
-    "Carried out numerous playtests and fine-tuned the <b>balance</b> between difficulty and fun",
-    "Created and configured levels, abilities, regular enemies and bosses in <b>Unity</b>"
+    "Built and iteratively improved a Mobile Action RPG prototype within one month, validated the core gameplay loop and initial concept, and designed a scalable combat system with varied characters and builds.",
+    "Conducted 10+ playtests, identified engagement issues during level exploration, and expanded the core gameplay by introducing a key-item collection mechanic.",
+    "Created and configured 40+ abilities independently, fully covering the game's content setup without requiring developer resources.",
+    "Resolved three types of visual defects in a 2.5D game by defining shader requirements for correct 2D/3D interaction, transparency, and object intersections.",
+    "Reduced the control learning time from four minutes to one minute for players without mobile-gaming experience and improved dash accuracy by ~30% by designing and validating a new control scheme.",
+    "",
+    "Established the game's foundation: designed the core loop, combat, and a deep system of abilities and attributes.",
+    "Created and configured over 40 abilities and their logic using an internal tool without involving developers.",
+    "Conducted over 10 playtests and used feedback from each to improve the game design and balance.",
+    "Resolved 2D/3D visual integration in the 2.5D game by defining shader requirements.",
+    "Designed and validated a more intuitive control scheme for a mobile action RPG.",
+    ""
   ],
   "project_r_other_tasks": [
     "",
-    "Developed the game’s market positioning: hook and retain factors, the TA’s motivations",
-    "Deconstructed the mobile action RPG genre, analysed the competition, and proposed the project’s USP and SSP",
-    "Filled the game with content in <b>Unity</b>: levels, abilities, enemies/bosses and their behaviour",
-    "Broke down the development into several iterations, starting with a prototype, to gradually test the design",
-    "Compiled a feature-list and a roadmap covering the full development through release and beyond",
-    "Wrote the conceptual and technical documentation for the project",
-    "Designed all the UX-wireframes in <b>Figma</b>",
-    "Configured VFX for all attacks and abilities",
-    "Identified and documented over 100 bugs",
+    "Developed the game’s market positioning by analysing the target audience’s motivations and defining its acquisition and retention factors.",
+    "Deconstructed the mobile action RPG genre, analysed competitors, and proposed the project’s USP and SSP.",
+    "Populated the game in <b>Unity</b> with levels, abilities, enemies/bosses, and their behaviours.",
+    "Divided development into several iterations, starting with a prototype, for phased design validation.",
+    "Created a feature list and roadmap for the full development cycle.",
+    "Wrote the project's conceptual and technical documentation.",
+    "Designed all UX wireframes in <b>Figma</b>.",
+    "Configured VFX for attacks and abilities.",
+    "Identified and documented 100+ bugs.",
     
     
     
@@ -279,17 +284,17 @@
   "moonshards_description": "A complex idle RPG with a focus on active skills, the use of consumables and pets. The game is inspired by “Hero Tale”, but features 2-on-2 combat.",
   "moonshards_key_contributions": [
     "",
-    "Translated the management’s vision into game logic: I designed the combat system, ability and item systems, the gacha-system",
-    "Developed a flexible mathematical model of difficulty, economy and progression rate, which made it easy to make changes to the game’s balance and iterate on it quickly",
-    "Formulated the FTUE: introduction to the game, tutorial, first objectives and early progression",
-    "Created and configured content: abilities, items, pets, enemies, and locations",
-    "Wrote all the technical documentation for the project",
+    "Translated management’s vision into game logic, designing the combat, ability, item, and gacha systems.",
+    "Built a flexible mathematical model for difficulty, economy, and progression that made balance changes easy and supported fast iteration.",
+    "Designed the FTUE: introduction, tutorial, initial goals, and early progression.",
+    "Created and configured abilities, items, pets, enemies, and locations.",
+    "Wrote the project's technical documentation.<br><a href=\"https://buildin.ai/share/0a48181b-2251-4ce2-9a7e-da291f29868a?code=V27803 [Buildin.AI]Project IDLE, documentation\" target=\"_blank\" rel=\"noreferrer\">Link to documentation pages</a>",
     
     
     
-    "I studied the genre and key references, picked the best solutions, and suggested my own improvements",
-    "Developed a mathematical model of the balance and set up a complex geometric progression",
-    "Filled the game with content: from locations and enemies to skills and items"
+    "Studied the genre and key references, selected the strongest solutions, and proposed improvements.",
+    "Developed a mathematical balance model and configured complex geometric progression.",
+    "Populated the game with locations, enemies, skills, and items."
   ],
   "moonshards_other_tasks": [
     "",
@@ -320,11 +325,11 @@
   "cool_kingdom_description": "Game inspired by “Reigns” and “Sort the Court!”. The characters come to the player, and he answers them with ‘yes’ or ‘no’. I directed the project from concept to launch.",
   "cool_kingdom_key_contributions": [
     "",
-    "Designed the game foundation: a flexible and scalable system of dialogues/quests, also wrote the text for it",
-    "Designed the gameplay, character designs and their lines, which helped the game receive high ratings from players (9.3/10 on CrazyGames)",
-    "Implemented native rewarded-ads, which achieved a conversion rate of 47.65%, with an average of 9.89 rewarded-ads per active player following conversion",
-    "Came up with the design and personalities of the characters, drew up the briefs for the artists",
-    "Wrote all the technical documentation for the project",
+    "Designed a flexible, scalable dialogue/quest system and wrote its content.",
+    "Designed the gameplay and characters, including their personalities and dialogue, helping the game earn a 9.3/10 player rating on CrazyGames.",
+    "Implemented native rewarded ads that reached a 47.65% conversion rate, averaging 9.89 rewarded ads per converted active player.",
+    "Defined the characters’ designs and personalities and prepared briefs for the artists.",
+    "Wrote the project's technical documentation.<br><a href=\"https://buildin.ai/share/5520687f-9b49-47a7-8b87-351190ea5448?code=V27803 [BuildIn.AI]Королевский совет, документация\" target=\"_blank\" rel=\"noreferrer\">Link to documentation pages</a>",
 
 
 
@@ -355,11 +360,11 @@
   "fruit_balls_description": "A simple game in the Suika genre. I tried to move away from the original formula and add more variety to gameplay with interesting mechanics.",
   "fruit_balls_key_contributions": [
     "",
-    "Formulated the game's vision: I deconstructed the Suika Game genre, analysed the competitors and identified the best solutions",
-    "Came up with the designs for the objects and levels, drew up the briefs for the artists",
+    "Defined the game vision by deconstructing the Suika genre, analysing competitors, and selecting the strongest solutions.",
+    "Designed objects and levels and prepared briefs for the artists.",
     "Designed interface layouts in <b>Figma</b>",
-    "Configured levels and interface in <b>Unity</b>",
-    "Wrote all the technical documentation for the project",
+    "Configured levels and UI in <b>Unity</b>",
+    "Wrote the project's technical documentation.<br><a href=\"https://buildin.ai/share/1d8e4cc4-8c4e-4f5a-9f3b-4f5275589240?code=V27803 [BuildIn.AI]Соединяй фрукты, документация\" target=\"_blank\" rel=\"noreferrer\">Link to documentation pages</a>",
     ""
   ],
   "fruit_balls_other_tasks": [
